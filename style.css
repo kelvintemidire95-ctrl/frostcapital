@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{margin:0;background:#07180f;color:#fff;font-family:system-ui,sans-serif;padding-bottom:90px}
+.c{background:#0f2e1e;border:1px solid #1d4a31;border-radius:22px;padding:16px;margin:12px}
+.hero{background:linear-gradient(135deg,#1f9d55,#0d5a32);border-color:#d6b73c}
+.b{background:linear-gradient(#ffd966,#f6b72b);color:#2a1d00;font-weight:800;border:0;border-radius:16px;padding:12px 18px;font-size:15px}
+.s{padding:8px 14px;font-size:13px}input{width:100%;background:#12301f;border:1px solid #1d4a31;border-radius:14px;padding:13px;color:#fff;margin:5px 0;font-size:15px}
+.big{font-size:40px;font-weight:900}.m{color:#8fcfa8;font-size:13px}.r{display:flex;justify-content:space-between;align-items:center;gap:10px}
+nav{position:fixed;bottom:10px;left:10px;right:10px;background:#0b2417;border:1px solid #1d4a31;border-radius:26px;display:flex;padding:6px}
+nav div{flex:1;text-align:center;padding:10px 0;border-radius:20px;font-size:12px;color:#8fcfa8;font-weight:700}nav .on{background:linear-gradient(#ffd966,#f6b72b);color:#2a1d00}
+#ld{position:fixed;inset:0;background:radial-gradient(#169150,#06190f);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9;font-weight:800}
+.pill{background:#14452c;border-radius:20px;padding:4px 10px;color:#5ef2a0;font-weight:800;font-size:13px}
